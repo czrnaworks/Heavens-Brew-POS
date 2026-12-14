@@ -1,0 +1,55 @@
+# Visual Studio / .NET Framework (VB.NET Windows Forms)
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.jfm
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# Test and coverage outputs
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Caches, temporary files, and debug logs
+*.cache
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Environment files and local secrets
+.env
+.env.*
+*.secrets
+appsettings.Local.json
+
+# Runtime personal POS data and submission archives
+HeavenBrewData.xml
+HeavenBrewData.xml.bak
+HeavenBrewData.xml.tmp
+*.zip
+
+# Pre-refinement local screenshot backups
+Screenshots/Before/
+
+# Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

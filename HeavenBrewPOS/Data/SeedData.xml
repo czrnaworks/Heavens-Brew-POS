@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HeavenBrewData>
+  <Products>
+    <ProductID>PRD-0001</ProductID>
+    <ProductName>Amerikanong Puyat</ProductName>
+    <ProductDescription>Americano</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>95.00</Price>
+    <StockQuantity>50</StockQuantity>
+    <ImagePath>Resources\Products\americano.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0002</ProductID>
+    <ProductName>Latte Na Naman</ProductName>
+    <ProductDescription>Café Latte</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>120.00</Price>
+    <StockQuantity>50</StockQuantity>
+    <ImagePath>Resources\Products\cafe_latte.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0003</ProductID>
+    <ProductName>Latte de Leche</ProductName>
+    <ProductDescription>Spanish Latte</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>145.00</Price>
+    <StockQuantity>40</StockQuantity>
+    <ImagePath>Resources\Products\spanish_latte.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0004</ProductID>
+    <ProductName>Karamelay</ProductName>
+    <ProductDescription>Caramel Latte</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>150.00</Price>
+    <StockQuantity>35</StockQuantity>
+    <ImagePath>Resources\Products\caramel_latte.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0005</ProductID>
+    <ProductName>Vanillambing Please</ProductName>
+    <ProductDescription>Vanilla Latte</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>135.00</Price>
+    <StockQuantity>35</StockQuantity>
+    <ImagePath>Resources\Products\vanilla_latte.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0006</ProductID>
+    <ProductName>Kapeng May Pa-Foam</ProductName>
+    <ProductDescription>Cappuccino</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>130.00</Price>
+    <StockQuantity>30</StockQuantity>
+    <ImagePath>Resources\Products\cappuccino.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0007</ProductID>
+    <ProductName>Mochang Ina</ProductName>
+    <ProductDescription>Mocha</ProductDescription>
+    <Category>Coffee</Category>
+    <Price>145.00</Price>
+    <StockQuantity>30</StockQuantity>
+    <ImagePath>Resources\Products\mocha.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0008</ProductID>
+    <ProductName>Matcharap</ProductName>
+    <ProductDescription>Matcha Latte</ProductDescription>
+    <Category>Non-coffee</Category>
+    <Price>155.00</Price>
+    <StockQuantity>20</StockQuantity>
+    <ImagePath>Resources\Products\matcha_latte.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0009</ProductID>
+    <ProductName>Tsokolokohan</ProductName>
+    <ProductDescription>Chocolate</ProductDescription>
+    <Category>Non-coffee</Category>
+    <Price>125.00</Price>
+    <StockQuantity>25</StockQuantity>
+    <ImagePath>Resources\Products\chocolate.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0010</ProductID>
+    <ProductName>So Berry</ProductName>
+    <ProductDescription>Strawberry Milk</ProductDescription>
+    <Category>Non-coffee</Category>
+    <Price>135.00</Price>
+    <StockQuantity>25</StockQuantity>
+    <ImagePath>Resources\Products\strawberry_milk.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0011</ProductID>
+    <ProductName>Butter Pa Siya</ProductName>
+    <ProductDescription>Butter Croissant</ProductDescription>
+    <Category>Pastries</Category>
+    <Price>85.00</Price>
+    <StockQuantity>15</StockQuantity>
+    <ImagePath>Resources\Products\butter_croissant.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0012</ProductID>
+    <ProductName>Cookie Ko</ProductName>
+    <ProductDescription>Chocolate Chip Cookie</ProductDescription>
+    <Category>Pastries</Category>
+    <Price>95.00</Price>
+    <StockQuantity>15</StockQuantity>
+    <ImagePath>Resources\Products\chocolate_chip_cookie.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0013</ProductID>
+    <ProductName>Sino Man, Roll Lang</ProductName>
+    <ProductDescription>Cinnamon Roll</ProductDescription>
+    <Category>Pastries</Category>
+    <Price>90.00</Price>
+    <StockQuantity>15</StockQuantity>
+    <ImagePath>Resources\Products\cinnamon_roll.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0014</ProductID>
+    <ProductName>Muffinaasa</ProductName>
+    <ProductDescription>Blueberry Muffin</ProductDescription>
+    <Category>Pastries</Category>
+    <Price>85.00</Price>
+    <StockQuantity>20</StockQuantity>
+    <ImagePath>Resources\Products\blueberry_muffin.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0015</ProductID>
+    <ProductName>Hambog ng Sagpro Cheese</ProductName>
+    <ProductDescription>Ham and Cheese Sandwich</ProductDescription>
+    <Category>Food</Category>
+    <Price>145.00</Price>
+    <StockQuantity>20</StockQuantity>
+    <ImagePath>Resources\Products\ham_cheese_sandwich.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+  <Products>
+    <ProductID>PRD-0016</ProductID>
+    <ProductName>Manok Na May Side Chick</ProductName>
+    <ProductDescription>Chicken Sandwich</ProductDescription>
+    <Category>Food</Category>
+    <Price>155.00</Price>
+    <StockQuantity>20</StockQuantity>
+    <ImagePath>Resources\Products\chicken_sandwich.png</ImagePath>
+    <IsActive>true</IsActive>
+  </Products>
+</HeavenBrewData>
